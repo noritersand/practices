@@ -1,0 +1,18 @@
+@import url('/styles/global/index.css');
+
+.Row {
+  display: table;
+  width: 100%;
+  /*Optional*/
+  table-layout: fixed;
+  /*Optional*/
+  border-spacing: 10px;
+}
+
+/*Optional*/
+.column {
+  display: table-cell;
+  background-color: rgb(230, 154, 154);
+}
+
+/*Optional*/

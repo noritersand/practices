@@ -1,0 +1,95 @@
+@charset "UTF-8";
+@import url('/styles/global/index.css');
+
+.item {
+  background-color: seagreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: 20px bold;
+  color: white;
+  white-space: nowrap;
+  padding: 10px;
+  /* place-content 작동 및 정렬 여백을 시각적으로 확인하기 위한 크기 설정 */
+  width: 120px;
+  height: 60px;
+}
+.item.font-small {
+  font-size: 14px;
+}
+.item.font-large {
+  font-size: 28px;
+}
+.item.width-auto {
+  width: auto;
+}
+.item.height-auto {
+  height: auto;
+}
+
+.container {
+  display: grid;
+  background-color: moccasin;
+  gap: 10px;
+  max-width: 100%;
+  min-height: 200px;
+  grid-template-columns: repeat(2, 80px);
+  /* Positional alignment 예시들 */
+}
+.container.ex-center-start {
+  place-content: center start;
+}
+.container.ex-start-center {
+  place-content: start center;
+}
+.container.ex-end-left {
+  place-content: end left;
+}
+/* 플렉스 레이아웃에서의 작동 확인을 위한 설정 (두 줄 이상 배치) */
+.container.ex-flex-start-center, .container.ex-flex-end-center {
+  display: flex;
+  flex-wrap: wrap;
+}
+.container.ex-flex-start-center .item, .container.ex-flex-end-center .item {
+  width: 45%;
+}
+.container.ex-flex-start-center {
+  place-content: flex-start center;
+}
+.container.ex-flex-end-center {
+  place-content: flex-end center;
+}
+/* Baseline alignment 예시들 (높이가 자동이어야 베이스라인 정렬 확인 가능) */
+.container.ex-baseline-center .item, .container.ex-first-baseline-space-evenly .item, .container.ex-last-baseline-right .item {
+  height: auto;
+}
+.container.ex-baseline-center {
+  place-content: baseline center;
+}
+.container.ex-first-baseline-space-evenly {
+  place-content: first baseline space-evenly;
+}
+.container.ex-last-baseline-right {
+  place-content: last baseline right;
+}
+/* Distributed alignment 예시들 (수직 정렬 확인을 위한 행 크기 및 고정 높이 적용) */
+.container.ex-space-between-space-evenly, .container.ex-space-around-space-evenly, .container.ex-space-evenly-stretch, .container.ex-stretch-space-evenly {
+  grid-template-rows: repeat(2, 40px);
+}
+.container.ex-space-between-space-evenly .item, .container.ex-space-around-space-evenly .item, .container.ex-space-evenly-stretch .item, .container.ex-stretch-space-evenly .item {
+  height: 100%;
+}
+.container.ex-space-between-space-evenly {
+  place-content: space-between space-evenly;
+}
+.container.ex-space-around-space-evenly {
+  place-content: space-around space-evenly;
+}
+.container.ex-space-evenly-stretch {
+  grid-template-columns: repeat(2, auto);
+  place-content: space-evenly stretch;
+}
+.container.ex-stretch-space-evenly {
+  grid-template-rows: repeat(2, auto);
+  place-content: stretch space-evenly;
+}

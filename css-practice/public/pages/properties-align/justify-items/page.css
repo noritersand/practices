@@ -1,0 +1,101 @@
+@charset "UTF-8";
+@import url('/styles/global/index.css');
+
+.item {
+  background-color: seagreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: 20px bold;
+  color: white;
+  white-space: nowrap;
+  padding: 10px;
+}
+.item.alt-dir {
+  direction: rtl;
+}
+.item.fs-large {
+  font-size: 32px;
+}
+.item.fs-small {
+  font-size: 14px;
+}
+.item.overflow-text {
+  width: 200px; /* 컨테이너(100px)보다 큰 상태를 연출하기 위한 강제 너비 */
+}
+
+.container {
+  display: grid;
+  background-color: moccasin;
+  gap: 10px;
+  max-width: 100%;
+  min-height: 100px;
+  margin-bottom: 10px;
+  /* Basic keywords */
+}
+.container.ex-normal {
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: normal;
+}
+.container.ex-stretch {
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: stretch;
+}
+/* Positional alignment */
+.container.ex-start {
+  grid-template-columns: 1fr;
+  justify-items: start;
+}
+.container.ex-center {
+  grid-template-columns: 1fr;
+  justify-items: center;
+}
+.container.ex-end {
+  grid-template-columns: 1fr;
+  justify-items: end;
+}
+.container.ex-flex-start-grid {
+  grid-template-columns: 1fr;
+  justify-items: flex-start;
+}
+.container.ex-flex-end-flexbox {
+  display: flex; /* Flexbox 컨테이너 설정 */
+  justify-items: flex-end; /* Flexbox 환경이므로 작동하지 않음 (무시됨) */
+}
+.container.ex-self-start {
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: self-start;
+}
+.container.ex-left {
+  grid-template-columns: 1fr;
+  justify-items: left;
+}
+.container.ex-right {
+  grid-template-columns: 1fr;
+  justify-items: right;
+}
+.container.ex-anchor-center {
+  grid-template-columns: 1fr;
+  justify-items: anchor-center;
+}
+/* Baseline alignment */
+.container.ex-baseline {
+  grid-template-columns: repeat(2, 1fr);
+  justify-items: baseline;
+}
+/* Overflow alignment */
+.container.ex-safe {
+  grid-template-columns: 100px;
+  justify-items: safe center;
+  overflow: auto;
+}
+.container.ex-unsafe {
+  grid-template-columns: 100px;
+  justify-items: unsafe center;
+  overflow: auto;
+}
+/* Legacy alignment */
+.container.ex-legacy {
+  grid-template-columns: 1fr;
+  justify-items: legacy center;
+}

@@ -1,24 +1,16 @@
 # css-practice
 
-CSS 테스트용 저장소. CSS 작성하기 귀찮아서 중간에 Sass로 바꿨음.
+CSS 테스트용 저장소. 중간에 Sass로 바꿨다가 다시 플레인 CSS로 돌아왔음.
 
 ## 실행 방법
 
 ```bash
 yarn install
 
-# Sass 컴파일
-yarn sass:build
-
-# Sass watch 모드로 컴파일
-yarn sass:watch
-
-# Sass watch 모드로 컴파일 + live-server 기동
-yarn dev
+# live-server 기동
+yarn live
 ```
 
-`package.json`에서 `src/styles` 아래에 있는 `.sass` 파일은 `public/pages` 아래에 `.css`로 변환됨.
-
-⚠️ `/public/pages` 아래에 있는 `.css` 파일은 Git 버전 관리 대상에 포함되지 않으니 주의
+공통 스타일은 `public/styles/global/index.css`에 모여 있고, 각 페이지의 `page.css`가 첫 줄에서 `@import`로 불러옴.
 
 끗.

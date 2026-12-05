@@ -1,0 +1,92 @@
+@import url('/styles/global/index.css');
+
+.item {
+  background-color: seagreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: 20px bold;
+  color: white;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+.container {
+  display: flex;
+  background-color: moccasin;
+  gap: 10px;
+  max-width: 100%;
+  min-height: 100px;
+  margin-bottom: 10px;
+  /* Positional alignment */
+}
+.container.ex-center {
+  justify-content: center;
+}
+.container.ex-start {
+  justify-content: start;
+}
+.container.ex-end {
+  justify-content: end;
+}
+.container.ex-flex-start {
+  justify-content: flex-start;
+}
+.container.ex-flex-end {
+  justify-content: flex-end;
+}
+.container.ex-left {
+  justify-content: left;
+}
+.container.ex-right {
+  justify-content: right;
+}
+/* Normal alignment */
+.container.ex-normal-flex {
+  display: flex;
+  justify-content: normal;
+}
+.container.ex-normal-grid {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: normal;
+}
+/* Distributed alignment */
+.container.ex-space-between {
+  justify-content: space-between;
+}
+.container.ex-space-around {
+  justify-content: space-around;
+}
+.container.ex-space-evenly {
+  justify-content: space-evenly;
+}
+.container.ex-stretch {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: stretch;
+}
+.container.ex-stretch .item {
+  white-space: normal;
+}
+/* Overflow alignment */
+.container.ex-safe-center {
+  display: flex;
+  justify-content: safe center;
+  overflow-x: auto;
+  width: 800px;
+}
+.container.ex-safe-center .item {
+  flex-shrink: 0;
+  width: 200px;
+}
+.container.ex-unsafe-center {
+  display: flex;
+  justify-content: unsafe center;
+  overflow-x: auto;
+  width: 800px;
+}
+.container.ex-unsafe-center .item {
+  flex-shrink: 0;
+  width: 200px;
+}

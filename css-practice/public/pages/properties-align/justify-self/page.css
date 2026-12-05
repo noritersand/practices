@@ -1,0 +1,110 @@
+@charset "UTF-8";
+@import url('/styles/global/index.css');
+
+.item {
+  background-color: seagreen;
+  font: 20px bold;
+  color: white;
+  padding: 10px;
+}
+.item.small-text {
+  font-size: 14px;
+}
+.item.large-text {
+  font-size: 32px;
+}
+.item.vertical {
+  writing-mode: vertical-rl;
+}
+.item.wide-item {
+  width: 220px;
+  white-space: nowrap;
+}
+/* Basic keywords */
+.item.ex-auto {
+  justify-self: auto;
+}
+.item.ex-normal {
+  justify-self: normal;
+}
+.item.ex-stretch {
+  justify-self: stretch;
+}
+/* Positional alignment */
+.item.ex-center {
+  justify-self: center;
+}
+.item.ex-start {
+  justify-self: start;
+}
+.item.ex-end {
+  justify-self: end;
+}
+.item.ex-flex-start {
+  justify-self: flex-start;
+}
+.item.ex-flex-end {
+  justify-self: flex-end;
+}
+.item.ex-self-start {
+  justify-self: self-start;
+}
+.item.ex-self-end {
+  justify-self: self-end;
+}
+.item.ex-left {
+  justify-self: left;
+}
+.item.ex-right {
+  justify-self: right;
+}
+/* Baseline alignment */
+.item.ex-baseline {
+  justify-self: baseline;
+}
+.item.ex-first-baseline {
+  justify-self: first baseline;
+}
+.item.ex-last-baseline {
+  justify-self: last baseline;
+}
+/* Overflow alignment */
+.item.ex-safe-center {
+  justify-self: safe center;
+}
+.item.ex-unsafe-center {
+  justify-self: unsafe center;
+}
+
+.container {
+  background-color: moccasin;
+  gap: 10px;
+  width: 100%;
+  min-height: 120px;
+  margin-bottom: 15px;
+}
+.container.block-layout {
+  display: block;
+}
+.container.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.container.grid-layout-3col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+.container.flex-layout {
+  display: flex;
+}
+.container.justify-center {
+  justify-items: center;
+}
+/* Overflow 테스트용 오버플로우 박스 */
+.container.overflow-box {
+  display: grid;
+  grid-template-columns: 120px;
+  width: 120px;
+  overflow-x: auto;
+  padding: 10px;
+}

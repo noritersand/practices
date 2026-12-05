@@ -11,11 +11,5 @@ yarn.lock
 .pnp.cjs
 .pnp.loader.mjs
 
-# sass
-public/styles/**/*.css
-public/styles/**/*.css.map
-public/pages/**/*.css
-public/pages/**/*.css.map
-
 .claude/*.local.md
 .claude/*.local.json

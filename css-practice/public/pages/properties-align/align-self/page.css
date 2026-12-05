@@ -1,0 +1,87 @@
+@charset "UTF-8";
+@import url('/styles/global/index.css');
+
+.item {
+  background-color: seagreen;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font: 20px bold;
+  color: white;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+.container {
+  display: flex;
+  background-color: moccasin;
+  gap: 10px;
+  max-width: 100%;
+  min-height: 180px;
+}
+/* flex 기본 컨테이너 */
+.container.ex-parent-center {
+  /* auto 예시용: 부모에 align-items: center를 설정하여 상속 동작 확인 */
+  align-items: center;
+}
+.container.ex-overflow {
+  height: 80px;
+  overflow: hidden;
+}
+.container .item-target {
+  background-color: coral;
+  /* Keyword Values */
+}
+.container .item-target.ex-auto {
+  align-self: auto;
+}
+.container .item-target.ex-normal {
+  align-self: normal;
+}
+/* Positional Alignment (center, start, end) */
+.container .item-target.ex-start {
+  align-self: start;
+}
+.container .item-target.ex-center {
+  align-self: center;
+}
+.container .item-target.ex-end {
+  align-self: end;
+}
+/* Self & Flex Positional */
+.container .item-target.ex-self-start {
+  writing-mode: vertical-lr;
+  align-self: self-start;
+}
+.container .item-target.ex-self-end {
+  writing-mode: vertical-lr;
+  align-self: self-end;
+}
+.container .item-target.ex-flex-start {
+  align-self: flex-start;
+}
+.container .item-target.ex-flex-end {
+  align-self: flex-end;
+}
+.container .item-target.ex-anchor-center {
+  align-self: anchor-center;
+}
+/* Baseline Alignment */
+.container .item-target.ex-first-baseline {
+  align-self: first baseline;
+}
+.container .item-target.ex-last-baseline {
+  align-self: last baseline;
+}
+.container .item-target.ex-stretch {
+  align-self: stretch;
+}
+/* Overflow Alignment */
+.container .item-target.ex-safe-center {
+  height: 250px;
+  align-self: safe center;
+}
+.container .item-target.ex-unsafe-center {
+  height: 250px;
+  align-self: unsafe center;
+}
