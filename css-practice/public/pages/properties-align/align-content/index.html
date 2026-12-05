@@ -98,11 +98,11 @@
 
           <h3>Normal Alignment</h3>
           <p>기본값으로, 레이아웃 모드에 따라 브라우저가 최적의 기본 배치를 결정한다.</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: normal
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: normal;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-normal">
@@ -117,11 +117,11 @@
           <p>컨테이너의 시작, 중앙, 끝 위치로 콘텐츠 줄/트랙을 수직 정렬한다.</p>
 
           <h4>start / flex-start</h4>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: start
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: start;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-start">
@@ -133,11 +133,11 @@
           </div>
 
           <h4>center</h4>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: center
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-center">
@@ -149,11 +149,11 @@
           </div>
 
           <h4>end / flex-end</h4>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: end
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: end;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-end">
@@ -166,11 +166,11 @@
 
           <h3>Baseline Alignment</h3>
           <p>각 줄에 있는 첫 번째 또는 마지막 텍스트 베이스라인을 기준으로 기준선을 일치시켜 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      height: 250px
-      align-content: first baseline
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      height: 250px;
+      align-content: first baseline;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-baseline">
@@ -186,11 +186,11 @@
 
           <h4>space-between</h4>
           <p>첫 번째 줄은 시작 지점에, 마지막 줄은 끝 지점에 붙이고 남은 공간을 균등하게 분배한다.</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: space-between
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: space-between;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-between">
@@ -203,11 +203,11 @@
 
           <h4>space-around</h4>
           <p>각 줄의 위아래에 동일한 여백을 배분한다.</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: space-around
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: space-around;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-around">
@@ -220,11 +220,11 @@
 
           <h4>space-evenly</h4>
           <p>줄과 컨테이너 경계, 그리고 줄과 줄 사이의 간격을 모두 동일하게 분배한다.</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: space-evenly
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: space-evenly;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-evenly">
@@ -237,11 +237,11 @@
 
           <h4>stretch</h4>
           <p>남은 여유 공간을 채우기 위해 줄/트랙의 높이를 늘린다. (아이템의 높이가 고정되어 있지 않을 때 작동)</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 250px
-      align-content: stretch
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 250px;
+      align-content: stretch;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-stretch">
@@ -260,11 +260,11 @@
             중앙 정렬을 시도하되, 콘텐츠가 컨테이너를 초과하여 상단 영역이 잘리는 현상이 발생하면
             <code class="language-css">start</code> 정렬로 자동 전환되어 데이터 손실을 방지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 120px
-      align-content: safe center
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 120px;
+      align-content: safe center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-safe-center">
@@ -280,11 +280,11 @@
             콘텐츠 잘림 현상 여부와 관계없이 무조건 컨테이너의 중앙에 정렬한다. 이로 인해 컨테이너 상단을 벗어난 영역은
             접근할 수 없게 될 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-wrap: wrap
-      height: 120px
-      align-content: unsafe center
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-wrap: wrap;
+      height: 120px;
+      align-content: unsafe center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-unsafe-center">

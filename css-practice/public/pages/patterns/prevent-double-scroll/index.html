@@ -30,10 +30,11 @@
             모달이 열렸을 때 body의 스타일을 변경하여 배경 스크롤을 막고, 스크롤바가 사라질 때 화면이 이동하는 shift
             현상을 방지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      body.modal-open
-        overflow: hidden
-        touch-action: none
+          <pre><code class="language-css"><!--
+      body.modal-open {
+        overflow: hidden;
+        touch-action: none;
+      }
       --></code></pre>
 
           <button type="button" class="buttons blue" data-open-modal-btn>모달 열기</button>

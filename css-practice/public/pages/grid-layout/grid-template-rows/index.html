@@ -75,9 +75,9 @@
           </p>
           <h3>px</h3>
           <p>행의 높이를 고정 수치로 지정하는 방식.</p>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: 40px 80px 40px
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: 40px 80px 40px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex01">
@@ -93,9 +93,9 @@
             fr은 Grid Layout에서만 쓰이는 특수한 단위로, 그리드 컨테이너 내부에서 고정 크기를 가진 요소들을 제외한 남은
             공간(leftover space) 중 grid track이 차지할 비율을 나타내는 값이다.
           </p>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: 1fr 2fr 3fr
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: 1fr 2fr 3fr;
       --></code></pre>
           <div class="code-result">
             <div class="container ex02">
@@ -110,9 +110,9 @@
             동일한 높이의 행을 반복 지정할 때 사용한다. 첫 번째 인수는 반복 횟수, 두 번째 인수는 반복할 행 높이를
             의미한다.
           </p>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: repeat(2, 80px)
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: repeat(2, 80px);
       --></code></pre>
           <div class="code-result">
             <div class="container ex03">
@@ -120,9 +120,9 @@
               <div class="item">2</div>
             </div>
           </div>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: repeat(3, 1fr)
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: repeat(3, 1fr);
       --></code></pre>
           <div class="code-result">
             <div class="container ex04">
@@ -137,9 +137,9 @@
             auto는 콘텐츠 크기를 기준으로 행의 높이를 자동으로 결정한다. 컨테이너에 여유 공간이 있으면 정렬/트랙 크기
             계산에 따라 늘어날 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: 50px auto 50px
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: 50px auto 50px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex05">
@@ -159,8 +159,8 @@
             max-content는 자식 엘리먼트 콘텐츠의 고유 크기(Intrinsic Size)를 최우선으로 보장하기 때문에 컨테이너가
             작으면 오버플로우가 발생할 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: max-content 50px
+          <pre><code class="language-css"><!--
+      grid-template-rows: max-content 50px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-template-rows-max-content">
@@ -174,8 +174,8 @@
             1개의 열 구조에서 행(Row) 트랙의 높이를 최소 콘텐츠 높이(<code class="language-css">min-content</code>)에
             맞춘다. 줄바꿈된 콘텐츠가 차지하는 수직 높이만큼만 트랙이 딱 맞춰서 축소된다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: min-content min-content
+          <pre><code class="language-css"><!--
+      grid-template-rows: min-content min-content;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-template-rows-min-content">
@@ -190,9 +190,9 @@
           <h3>minmax()</h3>
           <p>행의 최소 높이와 최대 높이를 범위로 지정한다. 첫 번째 인수가 최소 높이, 두 번째 인수가 최대 높이다.</p>
           <p>이 값을 지정하면 컨테이너의 높이 변화에 따라 행 트랙의 높이가 지정한 범위 안에서 커지거나 줄어든다.</p>
-          <pre><code class="language-sass"><!--
-      min-height: 200px
-      grid-template-rows: minmax(10px, 30px) minmax(50px, 80px) minmax(10px, 100px)
+          <pre><code class="language-css"><!--
+      min-height: 200px;
+      grid-template-rows: minmax(10px, 30px) minmax(50px, 80px) minmax(10px, 100px);
       --></code></pre>
           <div class="code-result">
             <div class="container ex06">
@@ -229,12 +229,12 @@
             컨테이너 높이에 맞춰 행 트랙이 계산된다. 남는 수직 여백이 발생할 경우 이를 아이템들이 나눠 가가지며 컨테이너
             높이를 가득 채운다.
           </p>
-          <pre><code class="language-sass"><!--
-      // auto-fill: 남는 수직 공간에 빈 행 트랙을 유지하여 1fr이 빈 트랙에도 나뉘어 적용됨
-      grid-template-rows: repeat(auto-fill, minmax(50px, 1fr))
+          <pre><code class="language-css"><!--
+      /* auto-fill: 남는 수직 공간에 빈 행 트랙을 유지하여 1fr이 빈 트랙에도 나뉘어 적용됨 */
+      grid-template-rows: repeat(auto-fill, minmax(50px, 1fr));
 
-      // auto-fit: 빈 행 트랙을 0px로 접어 기존 아이템들이 수직 전체 공간을 가득 채움
-      grid-template-rows: repeat(auto-fit, minmax(50px, 1fr))
+      /* auto-fit: 빈 행 트랙을 0px로 접어 기존 아이템들이 수직 전체 공간을 가득 채움 */
+      grid-template-rows: repeat(auto-fit, minmax(50px, 1fr));
       --></code></pre>
           <div class="code-result">
             <p><strong>auto-fill (repeat(auto-fill, minmax(50px, 1fr)))</strong></p>

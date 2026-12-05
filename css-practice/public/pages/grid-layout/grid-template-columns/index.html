@@ -79,8 +79,8 @@
 
           <h3>px</h3>
           <p>열의 너비를 고정 수치로 지정하는 방식.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: 100px 150px 200px
+          <pre><code class="language-css"><!--
+      grid-template-columns: 100px 150px 200px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex01">
@@ -96,8 +96,8 @@
             fr은 Grid Layout에서만 쓰이는 특수한 단위로, 그리드 컨테이너 내부에서 고정 크기를 가진 요소들을 제외한 남은
             공간(leftover space) 중 grid track이 차지할 비율을 나타내는 값이다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: 1fr 2fr 3fr
+          <pre><code class="language-css"><!--
+      grid-template-columns: 1fr 2fr 3fr;
       --></code></pre>
           <div class="code-result">
             <div class="container ex02">
@@ -112,8 +112,8 @@
             동일한 너비의 열을 반복 지정할 때 사용한다. 첫 번째 인수는 반복 횟수, 두 번째 인수는 반복할 열 크기를
             의미한다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 150px)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 150px);
       --></code></pre>
           <div class="code-result">
             <div class="container ex03">
@@ -121,8 +121,8 @@
               <div class="item">2</div>
             </div>
           </div>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(3, 1fr)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(3, 1fr);
       --></code></pre>
           <div class="code-result">
             <div class="container ex04">
@@ -137,8 +137,8 @@
             auto는 기본적으로 콘텐츠 크기를 기준으로 열 너비를 결정하며, 컨테이너에 여유 공간이 있으면 정렬/트랙 크기
             계산에 따라 늘어날 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: 50px auto 50px
+          <pre><code class="language-css"><!--
+      grid-template-columns: 50px auto 50px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex05">
@@ -158,9 +158,9 @@
             max-content는 자식 엘리먼트 콘텐츠의 고유 크기(Intrinsic Size)를 최우선으로 보장하기 때문에 컨테이너가
             작으면 오버플로우가 발생할 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      width: 600px
-      grid-template-columns: 1fr max-content
+          <pre><code class="language-css"><!--
+      width: 600px;
+      grid-template-columns: 1fr max-content;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-template-cols-max-content">
@@ -177,8 +177,8 @@
             >)에 맞춰 설정한다. 텍스트 단어 중 가장 긴 단어의 너비에 맞춰 트랙이 최소한으로 줄어들고 나머지 단어는
             줄바꿈된다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: 1fr min-content 1fr
+          <pre><code class="language-css"><!--
+      grid-template-columns: 1fr min-content 1fr;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-template-cols-min-content">
@@ -191,8 +191,8 @@
           <h3>minmax()</h3>
           <p>열의 최소 너비와 최대 너비를 범위로 지정한다. 첫 번째 인수가 최소 너비, 두 번째 인수가 최대 너비다.</p>
           <p>이 값을 지정하면 컨테이너의 너비 변화에 따라 열 트랙의 크기가 지정한 범위 안에서 커지거나 줄어든다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: minmax(100px, 1fr) minmax(100px, 1fr)
+          <pre><code class="language-css"><!--
+      grid-template-columns: minmax(100px, 1fr) minmax(100px, 1fr);
       --></code></pre>
           <p>width: 200px</p>
           <div class="code-result">
@@ -235,12 +235,12 @@
             컨테이너 폭에 따라 열 개수가 자동 조절될 뿐만 아니라, 남는 여백을 기존 아이템들이 나눠 가가지며 컨테이너
             전체 너비를 여백 없이 가득 채운다.
           </p>
-          <pre><code class="language-sass"><!--
-      // auto-fill: 남는 공간에 빈 트랙을 유지하므로 아이템이 일정 너비 이상 과도하게 확장되지 않음
-      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr))
+          <pre><code class="language-css"><!--
+      /* auto-fill: 남는 공간에 빈 트랙을 유지하므로 아이템이 일정 너비 이상 과도하게 확장되지 않음 */
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 
-      // auto-fit: 남는 빈 트랙을 0px로 접어서 기존 아이템들이 컨테이너 전체를 가득 채움
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr))
+      /* auto-fit: 남는 빈 트랙을 0px로 접어서 기존 아이템들이 컨테이너 전체를 가득 채움 */
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       --></code></pre>
           <div class="code-result">
             <p><strong>auto-fill (repeat(auto-fill, minmax(150px, 1fr)))</strong></p>
@@ -265,8 +265,8 @@
 
           <h5>auto-fill (repeat(auto-fill, 130px))</h5>
           <p>컨테이너 너비가 넓어져도 아이템 너비는 130px로 고정되며, 남는 공간에는 빈 트랙이 유지된다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(auto-fill, 130px)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(auto-fill, 130px);
       --></code></pre>
           <div class="code-result">
             <p><strong>width: 150px (1열 배치)</strong></p>
@@ -297,8 +297,8 @@
             <code class="language-css">1fr</code>이 없으므로 아이템 자체 너비는 130px로 유지되고 남는 공간은 우측
             여백으로 남는다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(auto-fit, 130px)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(auto-fit, 130px);
       --></code></pre>
           <div class="code-result">
             <p><strong>width: 150px (1열 배치)</strong></p>

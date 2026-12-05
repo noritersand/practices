@@ -69,26 +69,26 @@
 
         <section>
           <h2>Syntax</h2>
-          <pre><code class="language-sass"><!--
-  // Positional alignment
+          <pre><code class="language-css"><!--
+  /* Positional alignment */
   place-content: center start;
   place-content: start center;
   place-content: end left;
   place-content: flex-start center;
   place-content: flex-end center;
 
-  // Baseline alignment
+  /* Baseline alignment */
   place-content: baseline center;
   place-content: first baseline space-evenly;
   place-content: last baseline right;
 
-  // Distributed alignment
+  /* Distributed alignment */
   place-content: space-between space-evenly;
   place-content: space-around space-evenly;
   place-content: space-evenly stretch;
   place-content: stretch space-evenly;
 
-  // Global values
+  /* Global values */
   place-content: inherit;
   place-content: initial;
   place-content: revert;
@@ -109,10 +109,10 @@
               >start</code
             >)에 정렬한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: center start
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: center start;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-center-start">
@@ -128,10 +128,10 @@
               >center</code
             >)에 정렬한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: start center
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: start center;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-start-center">
@@ -147,10 +147,10 @@
               >left</code
             >) 가장자리에 맞춰 정렬한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: end left
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: end left;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-end-left">
@@ -164,10 +164,10 @@
             플렉스 레이아웃 교차 축 수직 정렬을 플렉스 컨테이너의 시작점(<code class="language-css">flex-start</code>)에
             맞추고, 수평 주 축 정렬은 중앙(<code class="language-css">center</code>)에 맞춘다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: flex
-  flex-wrap: wrap
-  place-content: flex-start center
+          <pre><code class="language-css"><!--
+  display: flex;
+  flex-wrap: wrap;
+  place-content: flex-start center;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-flex-start-center">
@@ -181,10 +181,10 @@
             플렉스 레이아웃 교차 축 수직 정렬을 플렉스 컨테이너의 끝점(<code class="language-css">flex-end</code>)에
             맞추고, 수평 주 축 정렬은 중앙(<code class="language-css">center</code>)에 맞춘다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: flex
-  flex-wrap: wrap
-  place-content: flex-end center
+          <pre><code class="language-css"><!--
+  display: flex;
+  flex-wrap: wrap;
+  place-content: flex-end center;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-flex-end-center">
@@ -200,10 +200,10 @@
             수직 방향은 베이스라인(<code class="language-css">baseline</code>)을 기준으로 정렬하고, 수평 방향은
             중앙(<code class="language-css">center</code>) 정렬을 적용한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: baseline center
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: baseline center;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-baseline-center">
@@ -217,10 +217,10 @@
             수직 방향은 첫 번째 베이스라인(<code class="language-css">first baseline</code>) 기준 정렬을 적용하고, 수평
             방향은 아이템 사이 및 양 끝 여백을 균등하게 분배(<code class="language-css">space-evenly</code>)한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: first baseline space-evenly
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: first baseline space-evenly;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-first-baseline-space-evenly">
@@ -234,10 +234,10 @@
             수직 방향은 마지막 베이스라인(<code class="language-css">last baseline</code>) 기준 정렬을 적용하고, 수평
             방향은 오른쪽(<code class="language-css">right</code>) 정렬을 적용한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  place-content: last baseline right
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  place-content: last baseline right;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-last-baseline-right">
@@ -256,11 +256,11 @@
               >space-evenly</code
             >)한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  grid-template-rows: repeat(2, 40px)
-  place-content: space-between space-evenly
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  grid-template-rows: repeat(2, 40px);
+  place-content: space-between space-evenly;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-space-between-space-evenly">
@@ -277,11 +277,11 @@
             방향은 모든 아이템 간격 및 양 끝 간격을 완전히 동일하게 분배(<code class="language-css">space-evenly</code
             >)한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  grid-template-rows: repeat(2, 40px)
-  place-content: space-around space-evenly
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  grid-template-rows: repeat(2, 40px);
+  place-content: space-around space-evenly;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-space-around-space-evenly">
@@ -297,11 +297,11 @@
             수직 방향은 트랙 간격과 양 끝 간격을 균등 분배(<code class="language-css">space-evenly</code>)하고, 수평
             방향은 자식 엘리먼트를 트랙에 맞게 늘려 배치(<code class="language-css">stretch</code>)한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, auto)
-  grid-template-rows: repeat(2, 40px)
-  place-content: space-evenly stretch
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  grid-template-rows: repeat(2, 40px);
+  place-content: space-evenly stretch;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-space-evenly-stretch">
@@ -317,11 +317,11 @@
             수직 방향은 남은 공간에 맞게 트랙 및 자식 엘리먼트를 늘리고(<code class="language-css">stretch</code>), 수평
             방향은 모든 간격을 균등 분배(<code class="language-css">space-evenly</code>)한다.
           </p>
-          <pre><code class="language-sass"><!--
-  display: grid
-  grid-template-columns: repeat(2, 80px)
-  grid-template-rows: repeat(2, auto)
-  place-content: stretch space-evenly
+          <pre><code class="language-css"><!--
+  display: grid;
+  grid-template-columns: repeat(2, 80px);
+  grid-template-rows: repeat(2, auto);
+  place-content: stretch space-evenly;
   --></code></pre>
           <div class="code-result">
             <div class="container ex-stretch-space-evenly">

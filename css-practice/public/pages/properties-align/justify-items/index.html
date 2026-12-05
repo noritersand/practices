@@ -56,12 +56,12 @@
 
         <section>
           <h2>Syntax</h2>
-          <pre><code class="language-sass"><!--
-      // Basic keywords
+          <pre><code class="language-css"><!--
+      /* Basic keywords */
       justify-items: normal;
       justify-items: stretch;
 
-      // Positional alignment
+      /* Positional alignment */
       justify-items: center;
       justify-items: start;
       justify-items: end;
@@ -73,21 +73,21 @@
       justify-items: right;
       justify-items: anchor-center;
 
-      // Baseline alignment
+      /* Baseline alignment */
       justify-items: baseline;
       justify-items: first baseline;
       justify-items: last baseline;
 
-      // Overflow alignment
+      /* Overflow alignment */
       justify-items: safe center;
       justify-items: unsafe center;
 
-      // Legacy alignment
+      /* Legacy alignment */
       justify-items: legacy left;
       justify-items: legacy right;
       justify-items: legacy center;
 
-      // Global values
+      /* Global values */
       justify-items: inherit;
       justify-items: initial;
       justify-items: revert;
@@ -106,10 +106,10 @@
             레이아웃 키워드에 따라 기본 작동을 수행한다. Grid에서는
             <code class="language-css">stretch</code>와 유사하다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      justify-items: normal
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: normal;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-normal">
@@ -120,10 +120,10 @@
 
           <h4>stretch</h4>
           <p>아이템의 너비가 명시적으로 지정되지 않은 경우, 그리드 영역의 가로 너비를 채우기 위해 강제로 늘어난다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      justify-items: stretch
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: stretch;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-stretch">
@@ -136,10 +136,10 @@
 
           <h4>start / center / end</h4>
           <p>그리드 영역 내에서 아이템을 각각 시작점, 중앙, 끝점으로 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(3, 1fr)
-      justify-items: start // 또는 center, end
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      justify-items: start; /* 또는 center, end */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-start">
@@ -159,15 +159,15 @@
             동일하게 작동한다. 하지만 Flexbox 레이아웃 컨테이너에서는
             <code class="language-css">justify-items</code> 프로퍼티 자체가 완전히 무시된다.
           </p>
-          <pre><code class="language-sass"><!--
-      // Grid 컨테이너: flex-start 정상 작동
-      display: grid
-      grid-template-columns: 1fr
-      justify-items: flex-start
+          <pre><code class="language-css"><!--
+      /* Grid 컨테이너: flex-start 정상 작동 */
+      display: grid;
+      grid-template-columns: 1fr;
+      justify-items: flex-start;
 
-      // Flexbox 컨테이너: justify-items 설정이 무시됨
-      display: flex
-      justify-items: flex-end
+      /* Flexbox 컨테이너: justify-items 설정이 무시됨 */
+      display: flex;
+      justify-items: flex-end;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-flex-start-grid">
@@ -180,10 +180,10 @@
 
           <h4>self-start / self-end</h4>
           <p>아이템 자체의 쓰기 방향(writing-mode) 축 시작점과 끝점을 기준으로 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      justify-items: self-start
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: self-start;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-self-start">
@@ -194,10 +194,10 @@
 
           <h4>left / right</h4>
           <p>쓰기 방향과 상관없이 무조건 물리적인 왼쪽(left) 또는 오른쪽(right)으로 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      justify-items: left // 또는 right
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: left; /* 또는 right */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-left">
@@ -210,10 +210,10 @@
 
           <h4>anchor-center</h4>
           <p>Anchor Positioning 사양에서 앵커 요소의 중앙에 정렬할 때 사용한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: 1fr
-      justify-items: anchor-center
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: 1fr;
+      justify-items: anchor-center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-anchor-center">
@@ -223,10 +223,10 @@
 
           <h3>Baseline Alignment</h3>
           <p>아이템 내부 첫 번째 또는 마지막 텍스트 줄의 베이스라인(기준선)을 맞춰 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      justify-items: baseline // 또는 first baseline, last baseline
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      justify-items: baseline; /* 또는 first baseline, last baseline */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-baseline">
@@ -243,10 +243,10 @@
             <code class="language-css">start</code> 정렬로 전환하며, <code class="language-css">unsafe</code>는 중앙
             정렬을 강제하여 넘친 영역이 잘리도록 둔다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: 100px
-      justify-items: safe center // 또는 unsafe center
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: 100px;
+      justify-items: safe center; /* 또는 unsafe center */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-safe">
@@ -259,10 +259,10 @@
 
           <h3>Legacy Alignment</h3>
           <p>부모 컨테이너의 정렬 특성을 자손 요소들에게 상속(Legacy)시키며 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: grid
-      grid-template-columns: 1fr
-      justify-items: legacy center
+          <pre><code class="language-css"><!--
+      display: grid;
+      grid-template-columns: 1fr;
+      justify-items: legacy center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-legacy">

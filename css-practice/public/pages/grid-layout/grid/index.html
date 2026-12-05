@@ -33,22 +33,22 @@
           </p>
 
           <p>구문 해석 형태는 세 가지로 나뉜다.</p>
-          <pre><code class="language-sass"><!--
-      // 1. grid-template
-      grid: grid-template-rows / grid-template-columns
-      grid: grid-template-areas
+          <pre><code class="language-css"><!--
+      /* 1. grid-template */
+      grid: grid-template-rows / grid-template-columns;
+      grid: grid-template-areas;
 
-      // 2. explicit rows / implicit columns
-      grid: grid-template-rows / auto-flow
-      grid: grid-template-rows / auto-flow dense
-      grid: grid-template-rows / auto-flow grid-auto-columns
-      grid: grid-template-rows / auto-flow dense grid-auto-columns
+      /* 2. explicit rows / implicit columns */
+      grid: grid-template-rows / auto-flow;
+      grid: grid-template-rows / auto-flow dense;
+      grid: grid-template-rows / auto-flow grid-auto-columns;
+      grid: grid-template-rows / auto-flow dense grid-auto-columns;
 
-      // 3. implicit rows / explicit columns
-      grid: auto-flow / grid-template-columns
-      grid: auto-flow dense / grid-template-columns
-      grid: auto-flow grid-auto-rows / grid-template-columns
-      grid: auto-flow dense grid-auto-rows / grid-template-columns
+      /* 3. implicit rows / explicit columns */
+      grid: auto-flow / grid-template-columns;
+      grid: auto-flow dense / grid-template-columns;
+      grid: auto-flow grid-auto-rows / grid-template-columns;
+      grid: auto-flow dense grid-auto-rows / grid-template-columns;
       --></code></pre>
           <div class="important">
             <p>
@@ -100,8 +100,8 @@
 
           <h3>grid-template</h3>
           <p>명시적 행과 열만 설정한다. (grid-template-rows / grid-template-columns)</p>
-          <pre><code class="language-sass"><!--
-      grid: repeat(3, 1fr) / repeat(3, 1fr)
+          <pre><code class="language-css"><!--
+      grid: repeat(3, 1fr) / repeat(3, 1fr);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-grid-template">
@@ -114,8 +114,8 @@
 
           <h3>explicit rows / implicit columns</h3>
           <p>행의 크기를 명시하고, 열은 auto-flow로 자동 생성하며 암시적 열 크기를 지정한다.</p>
-          <pre><code class="language-sass"><!--
-      grid: repeat(3, 1fr) / auto-flow 1fr
+          <pre><code class="language-css"><!--
+      grid: repeat(3, 1fr) / auto-flow 1fr;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-explicit-rows">
@@ -128,8 +128,8 @@
 
           <h3>implicit rows / explicit columns</h3>
           <p>열의 크기를 명시하고, 행은 auto-flow로 자동 생성하며 암시적 행 크기를 지정한다.</p>
-          <pre><code class="language-sass"><!--
-      grid: auto-flow 1fr / repeat(3, 1fr)
+          <pre><code class="language-css"><!--
+      grid: auto-flow 1fr / repeat(3, 1fr);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-implicit-rows">

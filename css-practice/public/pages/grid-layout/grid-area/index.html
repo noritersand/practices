@@ -25,8 +25,8 @@
         <section>
           <h2>개요</h2>
           <p>grid-area는 그리드 컨테이너 내의 개별 아이템이 차지할 영역을 지정하는 단축 프로퍼티다.</p>
-          <pre><code class="language-sass"><!--
-      grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end
+          <pre><code class="language-css"><!--
+      grid-area: grid-row-start / grid-column-start / grid-row-end / grid-column-end;
       --></code></pre>
           <p>
             grid-row-start, grid-column-start, grid-row-end, grid-column-end를 한 번에 설정하며, 각 프로퍼티는 슬래시로
@@ -71,15 +71,15 @@
 
           <h3>auto</h3>
           <p>일부만 auto로 지정하거나 모든 프로퍼티를 auto로 지정할 수 있다.</p>
-          <pre><code class="language-sass"><!--
-      grid-area: auto / 3 / -1 / auto
+          <pre><code class="language-css"><!--
+      grid-area: auto / 3 / -1 / auto;
       --></code></pre>
           <p>프로퍼티를 생략하면 auto로 설정되기 때문에 아래 넷은 동일하게 작동한다:</p>
-          <pre><code class="language-sass"><!--
-      grid-area: auto
-      grid-area: auto / auto
-      grid-area: auto / auto / auto
-      grid-area: auto / auto / auto / auto
+          <pre><code class="language-css"><!--
+      grid-area: auto;
+      grid-area: auto / auto;
+      grid-area: auto / auto / auto;
+      grid-area: auto / auto / auto / auto;
       --></code></pre>
           <p>
             grid-row-start, grid-column-start를 auto로 지정하면, 그리드 배치 알고리즘에 의해 알아서 빈 공간을 찾는다
@@ -91,17 +91,21 @@
             가장 자주 쓰이는 방식으로 영역 이름이나 라인 이름을 지정한다. grid-row-start를 제외한 나머지는 auto로
             설정된다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template: 'header header' 1fr 'side main' 2fr 'footer footer' 1fr / 1fr 3fr
+          <pre><code class="language-css"><!--
+      grid-template: 'header header' 1fr 'side main' 2fr 'footer footer' 1fr / 1fr 3fr;
 
-      .item-header
-        grid-area: header
-      .item-side
-        grid-area: side
-      .item-main
-        grid-area: main
-      .item-footer
-        grid-area: footer
+      .item-header {
+        grid-area: header;
+      }
+      .item-side {
+        grid-area: side;
+      }
+      .item-main {
+        grid-area: main;
+      }
+      .item-footer {
+        grid-area: footer;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container ex01">
@@ -119,14 +123,15 @@
           <p>
             첫 번째 값이 grid-row-start와 grid-row-end로, 두 번째 값이 grid-column-start와 grid-column-end로 설정된다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-areas: 'header header' 'sidebar main' 'footer footer'
-      grid-template-rows: 1fr 2fr 1fr
-      grid-template-columns: 1fr 3fr
+          <pre><code class="language-css"><!--
+      grid-template-areas: 'header header' 'sidebar main' 'footer footer';
+      grid-template-rows: 1fr 2fr 1fr;
+      grid-template-columns: 1fr 3fr;
 
-      .item-custom
-        grid-area: sidebar / header
-        // grid-area: sidebar / header / sidebar / header 와 동일
+      .item-custom {
+        grid-area: sidebar / header;
+        /* grid-area: sidebar / header / sidebar / header 와 동일 */
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container ex02">
@@ -137,17 +142,19 @@
           </div>
 
           <p>라인 이름을 지정한 방식이면 이렇게 된다</p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: [header-start] 1fr [header-end main-start] 2fr [main-end]
-      grid-template-columns: [full-start] 1fr [main-start] 3fr [full-end main-end]
+          <pre><code class="language-css"><!--
+      grid-template-rows: [header-start] 1fr [header-end main-start] 2fr [main-end];
+      grid-template-columns: [full-start] 1fr [main-start] 3fr [full-end main-end];
 
-      .item-header
-        grid-area: header-start / full-start
-        // grid-area: header-start / full-start / header-start / full-start 와 동일
+      .item-header {
+        grid-area: header-start / full-start;
+        /* grid-area: header-start / full-start / header-start / full-start 와 동일 */
+      }
 
-      .item-main
-        grid-area: main-start / main-start
-        // grid-area: main-start / main-start / main-start / main-start 와 동일
+      .item-main {
+        grid-area: main-start / main-start;
+        /* grid-area: main-start / main-start / main-start / main-start 와 동일 */
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container ex03">
@@ -158,14 +165,15 @@
           <img src="/images/custom-indent-two-value-line-names.png" />
 
           <h3>Integer &amp; Custom-ident Values</h3>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: [item-line] 50px [item-line] 50px [item-line] 50px [item-line] 50px [item-line] 50px
-      grid-template-columns: 1fr
+          <pre><code class="language-css"><!--
+      grid-template-rows: [item-line] 50px [item-line] 50px [item-line] 50px [item-line] 50px [item-line] 50px;
+      grid-template-columns: 1fr;
 
-      .item-target
-        // 'item-line'이라는 이름을 가진 행 라인 중 4번째 라인에서 시작
-        grid-area: 4 item-line
-        // grid-area: 4 item-line / auto / auto / auto 와 동일
+      .item-target {
+        /* 'item-line'이라는 이름을 가진 행 라인 중 4번째 라인에서 시작 */
+        grid-area: 4 item-line;
+        /* grid-area: 4 item-line / auto / auto / auto 와 동일 */
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container ex04">
@@ -174,14 +182,15 @@
           </div>
 
           <h3>Span &amp; Custom Ident values</h3>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(5, 50px)
-      grid-template-columns: repeat(3, 1fr)
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(5, 50px);
+      grid-template-columns: repeat(3, 1fr);
 
-      .item-span
-        // 행 방향으로 3개 트랙만큼 영역을 차지함
-        grid-area: span 3
-        // grid-area: span 3 / auto / auto / auto 와 동일
+      .item-span {
+        /* 행 방향으로 3개 트랙만큼 영역을 차지함 */
+        grid-area: span 3;
+        /* grid-area: span 3 / auto / auto / auto 와 동일 */
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container ex05">

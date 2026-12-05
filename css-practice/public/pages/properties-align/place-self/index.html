@@ -30,8 +30,8 @@
             인라인 방향(<code class="language-css">justify-self</code>)의 정렬을 한 번에 설정할 때 사용하는 단축
             프로퍼티다.
           </p>
-          <pre><code class="language-sass"><!--
-      place-self: align-self justify-self
+          <pre><code class="language-css"><!--
+      place-self: align-self justify-self;
       --></code></pre>
           <p>
             공백을 기준으로 좌측이 <code class="language-css">align-self</code>, 우측이
@@ -63,8 +63,8 @@
 
         <section>
           <h2>Syntax</h2>
-          <pre><code class="language-sass"><!--
-      // Positional alignment
+          <pre><code class="language-css"><!--
+      /* Positional alignment */
       place-self: auto center;
       place-self: normal start;
       place-self: center normal;
@@ -76,13 +76,13 @@
       place-self: flex-end normal;
       place-self: anchor-center;
 
-      // Baseline alignment
+      /* Baseline alignment */
       place-self: baseline normal;
       place-self: first baseline auto;
       place-self: last baseline normal;
       place-self: stretch auto;
 
-      // Global values
+      /* Global values */
       place-self: inherit;
       place-self: initial;
       place-self: revert;
@@ -103,9 +103,10 @@
               >auto</code
             >)하고, 수평 방향은 중앙 정렬을 적용한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: auto center
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: auto center;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -119,9 +120,10 @@
             수직 방향은 기본 정렬 방식인 <code class="language-css">normal</code>을 유지하고, 수평 방향은
             <code class="language-css">start</code>(시작점)로 정렬한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: normal start
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: normal start;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -135,9 +137,10 @@
             수직 방향은 중앙 정렬을 적용하고, 수평 방향은 기본 정렬 방식인
             <code class="language-css">normal</code>을 유지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: center normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: center normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -151,9 +154,10 @@
             수직 방향은 <code class="language-css">start</code>로 정렬하고, 수평 방향은 부모 컨테이너의
             <code class="language-css">justify-items</code> 설정을 상속받는다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: start auto
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: start auto;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -167,9 +171,10 @@
             수직 방향은 <code class="language-css">end</code>(끝점)로 정렬하고, 수평 방향은 기본 정렬 방식인
             <code class="language-css">normal</code>을 유지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: end normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: end normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -183,9 +188,10 @@
             수직 방향은 엘리먼트 자체의 여백 가장자리 시작점(<code class="language-css">self-start</code>)에 맞추고,
             수평 방향은 부모 정렬을 상속받는다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: self-start auto
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: self-start auto;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -199,9 +205,10 @@
             수직 방향은 엘리먼트 자체의 여백 가장자리 끝점(<code class="language-css">self-end</code>)에 맞추고, 수평
             방향은 <code class="language-css">normal</code> 정렬을 적용한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: self-end normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: self-end normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -215,9 +222,10 @@
             플렉스 레이아웃에서 교차 축 정렬을 플렉스 라인의 시작점(<code class="language-css">flex-start</code>)에
             맞춘다. (수평 정렬 값은 무시된다)
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: flex-start auto
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: flex-start auto;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container container-flex">
@@ -231,9 +239,10 @@
             플렉스 레이아웃에서 교차 축 정렬을 플렉스 라인의 끝점(<code class="language-css">flex-end</code>)에 맞춘다.
             (수평 정렬 값은 무시된다)
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: flex-end normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: flex-end normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container container-flex">
@@ -244,9 +253,10 @@
 
           <h4>anchor-center</h4>
           <p>CSS Anchor Positioning 사양에 따라 지정된 앵커 엘리먼트의 중심에 맞추어 정렬을 적용한다.</p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: anchor-center
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: anchor-center;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -262,9 +272,10 @@
             수직 정렬을 다른 엘리먼트의 베이스라인(<code class="language-css">baseline</code>)에 맞추고, 수평 정렬은
             <code class="language-css">normal</code>을 유지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: baseline normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: baseline normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -278,9 +289,10 @@
             수직 정렬을 가장 첫 번째 베이스라인(<code class="language-css">first baseline</code>)에 맞추고, 수평 방향은
             부모의 정렬을 상속한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: first baseline auto
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: first baseline auto;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -294,9 +306,10 @@
             수직 정렬을 가장 마지막 베이스라인(<code class="language-css">last baseline</code>)에 맞추고, 수평 방향은
             <code class="language-css">normal</code> 정렬을 적용한다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: last baseline normal
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: last baseline normal;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">
@@ -310,9 +323,10 @@
             수직 방향은 트랙 높이에 맞추어 늘리고(<code class="language-css">stretch</code>), 수평 방향은 부모 정렬
             방식을 상속받는다.
           </p>
-          <pre><code class="language-sass"><!--
-      .item-target
-        place-self: stretch auto
+          <pre><code class="language-css"><!--
+      .item-target {
+        place-self: stretch auto;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container">

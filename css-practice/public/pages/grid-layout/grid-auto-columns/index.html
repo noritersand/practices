@@ -110,10 +110,10 @@
 
           <h3>auto</h3>
           <p>기본값으로, 내부 콘텐츠의 너비에 맞춰 암시적 열의 크기가 자동으로 결정된다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
-      grid-auto-columns: auto
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
+      grid-auto-columns: auto;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-auto">
@@ -128,10 +128,10 @@
           <p>단일 값을 지정하여 생성되는 모든 암시적 열에 동일한 너비 규칙을 적용한다.</p>
 
           <h4>Fixed Length (px)</h4>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
-      grid-auto-columns: 120px
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
+      grid-auto-columns: 120px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-px">
@@ -146,10 +146,10 @@
           <p>
             최소 너비를 보장하되, 콘텐츠가 길어지면 <code class="language-css">auto</code>처럼 너비가 알아서 늘어난다.
           </p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
-      grid-auto-columns: minmax(100px, auto)
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(100px, auto);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-minmax">
@@ -162,14 +162,15 @@
 
           <h4>fit-content()</h4>
           <p>콘텐츠 크기에 맞추되 지정한 상한선을 넘지 않는다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
       grid-auto-columns: fit-content(150px);
 
-      .item
-        white-space: normal
-        word-break: break-word
+      .item {
+        white-space: normal;
+        word-break: break-word;
+      }
       --></code></pre>
           <p>
             이 경우 상한선은 150px이지만 <code class="language-css">white-space: nowrap</code> 등이 설정되어 텍스트
@@ -193,9 +194,9 @@
             너비가 100px, 200px, 100px, 200px 순으로 번갈아가며 반복 적용된다.
           </p>
 
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
       grid-auto-columns: min-content max-content auto;
       --></code></pre>
           <div class="code-result">
@@ -212,9 +213,9 @@
           </div>
 
           <h4>px</h4>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
       grid-auto-columns: 100px 150px 390px;
       --></code></pre>
           <div class="code-result">
@@ -238,14 +239,14 @@
               <code class="language-css">max-width</code> 등)가 설정되어 있어야 비율 계산이 정상적으로 작동한다.
             </p>
           </div>
-          <pre><code class="language-sass"><!--
-      grid-template-rows: repeat(2, 1fr)
-      grid-auto-flow: column
-      width: 800px
-      // 1번 열은 200px 고정 명시적 열로 지정
-      grid-template-columns: 200px
-      // 2번 열부터: 최소 너비를 0으로 강제하여 콘텐츠 크기에 상관없이 0.5 : 3 : 1 비율 적용
-      grid-auto-columns: minmax(0, 0.5fr) minmax(0, 3fr) minmax(0, 1fr)
+          <pre><code class="language-css"><!--
+      grid-template-rows: repeat(2, 1fr);
+      grid-auto-flow: column;
+      width: 800px;
+      /* 1번 열은 200px 고정 명시적 열로 지정 */
+      grid-template-columns: 200px;
+      /* 2번 열부터: 최소 너비를 0으로 강제하여 콘텐츠 크기에 상관없이 0.5 : 3 : 1 비율 적용 */
+      grid-auto-columns: minmax(0, 0.5fr) minmax(0, 3fr) minmax(0, 1fr);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-multi-fr">

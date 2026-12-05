@@ -108,9 +108,9 @@
 
           <h3>auto</h3>
           <p>기본값으로, 내부 콘텐츠의 높이에 맞춰 암시적 행의 크기가 자동으로 결정된다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: auto
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: auto;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-auto">
@@ -125,9 +125,9 @@
           <p>단일 값을 지정하여 생성되는 모든 암시적 행에 동일한 크기 규칙을 적용한다.</p>
 
           <h4>Fixed Length</h4>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: 80px
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: 80px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-px">
@@ -140,9 +140,9 @@
 
           <h4>minmax()</h4>
           <p>최소 높이를 보장하되, 콘텐츠가 많아지면 높이가 자율적으로 늘어난다(auto).</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: minmax(60px, auto)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: minmax(60px, auto);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-minmax">
@@ -155,9 +155,9 @@
 
           <h4>fit-content()</h4>
           <p>콘텐츠 크기에 맞추되 지정한 상한선을 넘지 않는다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: fit-content(100px)
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: fit-content(100px);
       --></code></pre>
           <div class="code-result">
             <div class="container ex-fit-content">
@@ -171,9 +171,9 @@
           <h3>Multiple Track-size Values</h3>
           <p>공백으로 구분된 패턴이 행이 추가될 때마다 순차적으로 반복 적용된다.</p>
 
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: min-content max-content auto
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: min-content max-content auto;
       --></code></pre>
           <p>이 경우 네 번째 행은 min-content가 적용된다.</p>
           <div class="code-result">
@@ -190,9 +190,9 @@
           </div>
 
           <h4>px</h4>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      grid-auto-rows: 100px 150px 390px
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: 100px 150px 390px;
       --></code></pre>
           <p>마찬가지로 네 번째 행은 100px이 적용된다.</p>
           <div class="code-result">
@@ -216,11 +216,11 @@
               의존하여 제대로 비율 분배가 되지 않으므로 height 설정을 유의해야 한다.
             </p>
           </div>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(2, 1fr)
-      height: 400px
-      grid-template-rows: 100px
-      grid-auto-rows: 0.5fr 3fr 1fr
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(2, 1fr);
+      height: 400px;
+      grid-template-rows: 100px;
+      grid-auto-rows: 0.5fr 3fr 1fr;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-multi-fr">

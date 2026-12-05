@@ -59,35 +59,35 @@
 
         <section>
           <h2>Syntax</h2>
-          <pre><code class="language-sass"><!--
+          <pre><code class="language-css"><!--
 /* Positional alignment */
-justify-content: center
-justify-content: start
-justify-content: end
-justify-content: flex-start
-justify-content: flex-end
-justify-content: left
-justify-content: right
+justify-content: center;
+justify-content: start;
+justify-content: end;
+justify-content: flex-start;
+justify-content: flex-end;
+justify-content: left;
+justify-content: right;
 
 /* Normal alignment */
-justify-content: normal
+justify-content: normal;
 
 /* Distributed alignment */
-justify-content: space-between
-justify-content: space-around
-justify-content: space-evenly
-justify-content: stretch
+justify-content: space-between;
+justify-content: space-around;
+justify-content: space-evenly;
+justify-content: stretch;
 
 /* Overflow alignment */
-justify-content: safe center
-justify-content: unsafe center
+justify-content: safe center;
+justify-content: unsafe center;
 
 /* Global values */
-justify-content: inherit
-justify-content: initial
-justify-content: revert
-justify-content: revert-layer
-justify-content: unset
+justify-content: inherit;
+justify-content: initial;
+justify-content: revert;
+justify-content: revert-layer;
+justify-content: unset;
       --></code></pre>
         </section>
 
@@ -99,9 +99,9 @@ justify-content: unset
 
           <h4>center</h4>
           <p>아이템들을 주축의 중앙으로 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: center
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: center;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-center">
@@ -113,10 +113,10 @@ justify-content: center
 
           <h4>start / end</h4>
           <p>글쓰기 방향(writing-mode)의 시작점 또는 끝점에 맞춰 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: start
-// 또는 justify-content: end
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: start;
+/* 또는 justify-content: end */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-start">
@@ -131,10 +131,10 @@ justify-content: start
 
           <h4>flex-start / flex-end</h4>
           <p>플렉스 컨테이너의 시작점 또는 끝점에 맞춰 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: flex-start
-// 또는 justify-content: flex-end
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: flex-start;
+/* 또는 justify-content: flex-end */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-flex-start">
@@ -149,10 +149,10 @@ justify-content: flex-start
 
           <h4>left / right</h4>
           <p>글쓰기 방향과 무관하게 물리적 왼쪽 또는 오른쪽 가장자리에 맞춘다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: left
-// 또는 justify-content: right
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: left;
+/* 또는 justify-content: right */
       --></code></pre>
           <div class="code-result">
             <div class="container ex-left">
@@ -174,15 +174,15 @@ justify-content: left
             <code class="language-css">stretch</code>처럼 작동하여 트랙 크기가 <code class="language-css">auto</code>일
             때 남는 공간을 채운다.
           </p>
-          <pre><code class="language-sass"><!--
-// Flexbox에서의 normal
-display: flex
-justify-content: normal
+          <pre><code class="language-css"><!--
+/* Flexbox에서의 normal */
+display: flex;
+justify-content: normal;
 
-// Grid에서의 normal (auto 트랙이 남는 공간을 채움)
-display: grid
-grid-template-columns: auto auto
-justify-content: normal
+/* Grid에서의 normal (auto 트랙이 남는 공간을 채움) */
+display: grid;
+grid-template-columns: auto auto;
+justify-content: normal;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-normal-flex">
@@ -200,9 +200,9 @@ justify-content: normal
 
           <h4>space-between</h4>
           <p>첫 아이템은 시작점에, 마지막 아이템은 끝점에 붙이고 남은 여백을 아이템 사이에 동일하게 배분한다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: space-between
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: space-between;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-between">
@@ -214,9 +214,9 @@ justify-content: space-between
 
           <h4>space-around</h4>
           <p>각 아이템의 양옆에 동일한 여백을 부여한다. 양 끝 여백의 크기는 아이템 사이 여백 크기의 절반이 된다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: space-around
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: space-around;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-around">
@@ -228,9 +228,9 @@ justify-content: space-around
 
           <h4>space-evenly</h4>
           <p>양 끝 여백을 포함하여 모든 아이템 사이의 여백을 완벽히 동일하게 분배한다.</p>
-          <pre><code class="language-sass"><!--
-display: flex
-justify-content: space-evenly
+          <pre><code class="language-css"><!--
+display: flex;
+justify-content: space-evenly;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-space-evenly">
@@ -251,10 +251,10 @@ justify-content: space-evenly
               담당하며, stretch는 flex-start와 동일하게 작동한다.
             </p>
           </div>
-          <pre><code class="language-sass"><!--
-display: grid
-grid-template-columns: auto auto
-justify-content: stretch
+          <pre><code class="language-css"><!--
+display: grid;
+grid-template-columns: auto auto;
+justify-content: stretch;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-stretch">
@@ -272,11 +272,11 @@ justify-content: stretch
             <code class="language-css">start</code>로 자동 전환한다. 왼쪽 영역이 잘리지 않으므로 스크롤을 내려 모든
             아이템을 확인할 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      justify-content: safe center
-      overflow-x: auto
-      width: 800px
+          <pre><code class="language-css"><!--
+      display: flex;
+      justify-content: safe center;
+      overflow-x: auto;
+      width: 800px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-safe-center">
@@ -293,11 +293,11 @@ justify-content: stretch
             넘침 여부와 관계없이 강제로 중앙 정렬을 유지한다. 아이템이 좌우 양쪽으로 넘쳐나며, 왼쪽 밖으로 넘어간
             콘텐츠는 스크롤을 풀어도 접근할 수 없어 데이터 손실이 발생한다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      justify-content: unsafe center
-      overflow-x: auto
-      width: 800px
+          <pre><code class="language-css"><!--
+      display: flex;
+      justify-content: unsafe center;
+      overflow-x: auto;
+      width: 800px;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-unsafe-center">

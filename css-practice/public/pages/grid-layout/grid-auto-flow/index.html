@@ -67,18 +67,19 @@
           <h2>Values</h2>
 
           <p>✅ 배치 효과를 명확히 확인하기 위해 특정 아이템에 크기를 지정하였음</p>
-          <pre><code class="language-sass"><!--
-      .item-wide
-        grid-column: span 2
-        background-color: darkslategrey
+          <pre><code class="language-css"><!--
+      .item-wide {
+        grid-column: span 2;
+        background-color: darkslategrey;
+      }
       --></code></pre>
 
           <h3>row</h3>
           <p>기본값. 아이템을 행(가로) 방향으로 차례대로 채워 나간다. 한 행이 차면 다음 행으로 이동한다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(3, 1fr)
-      grid-template-rows: repeat(3, 1fr)
-      grid-auto-flow: row
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      grid-auto-flow: row;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-row">
@@ -114,10 +115,10 @@
 
           <h3>column</h3>
           <p>아이템을 열(세로) 방향으로 차례대로 채워 나간다. 한 열이 차면 다음 열로 이동한다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(3, 1fr)
-      grid-template-rows: repeat(3, 1fr)
-      grid-auto-flow: column
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      grid-auto-flow: column;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-column">
@@ -130,10 +131,10 @@
 
           <h3>column dense</h3>
           <p>열 방향으로 배치하면서 발생한 세로 방향의 빈 공간에 후순위 아이템을 채워 넣는다.</p>
-          <pre><code class="language-sass"><!--
-      grid-template-columns: repeat(3, 1fr)
-      grid-template-rows: repeat(3, 1fr)
-      grid-auto-flow: column dense
+          <pre><code class="language-css"><!--
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      grid-auto-flow: column dense;
       --></code></pre>
           <div class="code-result">
             <div class="container ex-column-dense">

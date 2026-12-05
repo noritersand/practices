@@ -105,15 +105,17 @@
             기본값으로, 부모 컨테이너의 <code class="language-css">justify-items</code> 값을 그대로 상속받아 적용한다.
             부모에 지정된 값이 없으면 <code class="language-css">normal</code>로 작동한다.
           </p>
-          <pre><code class="language-sass"><!--
-  // Grid 아이템
-  .grid-container
-    display: grid
-    grid-template-columns: repeat(2, 1fr)
-    justify-items: center
+          <pre><code class="language-css"><!--
+  /* Grid 아이템 */
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-items: center;
+  }
 
-  .item.ex-auto
-    justify-self: auto
+  .item.ex-auto {
+    justify-self: auto;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout justify-center">
@@ -127,9 +129,10 @@
             레이아웃 모드에 따른 기본 정렬 상태를 사용한다. Grid에서는
             <code class="language-css">stretch</code>처럼 영역을 채우도록 작동한다.
           </p>
-          <pre><code class="language-sass"><!--
-  .item.ex-normal
-    justify-self: normal
+          <pre><code class="language-css"><!--
+  .item.ex-normal {
+    justify-self: normal;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -143,9 +146,10 @@
             너비(width)가 명시적으로 지정되지 않은 경우, 아이템이 속한 정렬 영역의 인라인 축 전체 너비를 채우도록
             늘어난다.
           </p>
-          <pre><code class="language-sass"><!--
-  .item.ex-stretch
-    justify-self: stretch
+          <pre><code class="language-css"><!--
+  .item.ex-stretch {
+    justify-self: stretch;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -161,22 +165,27 @@
             아이템을 정렬 영역의 중앙, 시작점, 끝점에 정렬한다. 일반 블록 레이아웃 및 Grid 레이아웃 모두에서 적용
             가능하다.
           </p>
-          <pre><code class="language-sass"><!--
-  // 일반 블록 레이아웃 (Block Layout)
-  .block-container
-    display: block
+          <pre><code class="language-css"><!--
+  /* 일반 블록 레이아웃 (Block Layout) */
+  .block-container {
+    display: block;
+  }
 
-  .item.ex-center
-    justify-self: center
-  .item.ex-start
-    justify-self: start
-  .item.ex-end
-    justify-self: end
+  .item.ex-center {
+    justify-self: center;
+  }
+  .item.ex-start {
+    justify-self: start;
+  }
+  .item.ex-end {
+    justify-self: end;
+  }
 
-  // Grid 레이아웃
-  .grid-container
-    display: grid
-    grid-template-columns: repeat(3, 1fr)
+  /* Grid 레이아웃 */
+  .grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
   --></code></pre>
           <div class="code-result">
             <!-- 일반 블록 레이아웃 예시 -->
@@ -199,14 +208,16 @@
             각각 <code class="language-css">start</code>, <code class="language-css">end</code>와 동일하게 작동하지만,
             **Flexbox 레이아웃 내에서는 프로퍼티 자체가 무시된다.**
           </p>
-          <pre><code class="language-sass"><!--
-  // Grid에서는 정상 작동
-  .grid-container .item.ex-flex-start
-    justify-self: flex-start
+          <pre><code class="language-css"><!--
+  /* Grid에서는 정상 작동 */
+  .grid-container .item.ex-flex-start {
+    justify-self: flex-start;
+  }
 
-  // Flexbox에서는 무시됨 (정렬 변화 없음)
-  .flex-container .item.ex-flex-start
-    justify-self: flex-start
+  /* Flexbox에서는 무시됨 (정렬 변화 없음) */
+  .flex-container .item.ex-flex-start {
+    justify-self: flex-start;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -224,10 +235,11 @@
             부모 컨테이너의 쓰기 방향이 아닌, 해당 개별 아이템 자신의 쓰기 방향(Writing Mode) 기준 시작점 또는 끝점에
             정렬한다.
           </p>
-          <pre><code class="language-sass"><!--
-  .item.ex-self-start.vertical
-    writing-mode: vertical-rl
-    justify-self: self-start
+          <pre><code class="language-css"><!--
+  .item.ex-self-start.vertical {
+    writing-mode: vertical-rl;
+    justify-self: self-start;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -238,11 +250,13 @@
 
           <h4>left / right</h4>
           <p>쓰기 방향(Writing Mode)과 상관없이 무조건 정렬 영역의 왼쪽 또는 오른쪽에 맞춰 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-  .item.ex-left
-    justify-self: left
-  .item.ex-right
-    justify-self: right
+          <pre><code class="language-css"><!--
+  .item.ex-left {
+    justify-self: left;
+  }
+  .item.ex-right {
+    justify-self: right;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -255,9 +269,10 @@
 
           <h4>baseline / first baseline / last baseline</h4>
           <p>인라인 축 방향의 텍스트 베이스라인(기준선)에 맞추어 개별 아이템을 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-  .item.ex-baseline
-    justify-self: baseline
+          <pre><code class="language-css"><!--
+  .item.ex-baseline {
+    justify-self: baseline;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container grid-layout">
@@ -275,21 +290,25 @@
             반면 <code class="language-css">unsafe center</code>는 넘침 여부와 관계없이 강제로 중앙 정렬하여 좌우 양쪽이
             잘릴 수 있다.
           </p>
-          <pre><code class="language-sass"><!--
-  .container.overflow-box
-    display: grid
-    grid-template-columns: 100px
-    overflow-x: auto
+          <pre><code class="language-css"><!--
+  .container.overflow-box {
+    display: grid;
+    grid-template-columns: 100px;
+    overflow-x: auto;
+  }
 
-  .item.wide-item
-    width: 200px
-    white-space: nowrap
+  .item.wide-item {
+    width: 200px;
+    white-space: nowrap;
+  }
 
-  .item.ex-safe-center
-    justify-self: safe center
+  .item.ex-safe-center {
+    justify-self: safe center;
+  }
 
-  .item.ex-unsafe-center
-    justify-self: unsafe center
+  .item.ex-unsafe-center {
+    justify-self: unsafe center;
+  }
   --></code></pre>
           <div class="code-result">
             <div class="container overflow-box">

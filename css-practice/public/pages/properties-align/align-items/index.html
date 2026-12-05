@@ -118,17 +118,17 @@
             <code class="language-css">normal</code> 및 <code class="language-css">stretch</code> 키워드는 기본 정렬을
             수행하며, 지정된 크기가 없는 아이템을 컨테이너 높이에 맞춰 늘린다.
           </p>
-          <pre><code class="language-sass"><!--
-      // Flex Container (stretch)
-      display: flex
-      align-items: stretch
-      height: 120px
+          <pre><code class="language-css"><!--
+      /* Flex Container (stretch) */
+      display: flex;
+      align-items: stretch;
+      height: 120px;
 
-      // Grid Container (normal)
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      align-items: normal
-      height: 120px
+      /* Grid Container (normal) */
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-items: normal;
+      height: 120px;
       --></code></pre>
           <div class="code-result">
             <h4>Flex - stretch</h4>
@@ -145,17 +145,17 @@
 
           <h3>Positional Alignment</h3>
           <p>아이템을 교차 축 기준 시작점, 중앙, 끝점으로 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      // Flex Container (center)
-      display: flex
-      align-items: center
-      height: 120px
+          <pre><code class="language-css"><!--
+      /* Flex Container (center) */
+      display: flex;
+      align-items: center;
+      height: 120px;
 
-      // Grid Container (start / end)
-      display: grid
-      grid-template-columns: repeat(2, 1fr)
-      align-items: start
-      height: 120px
+      /* Grid Container (start / end) */
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      align-items: start;
+      height: 120px;
       --></code></pre>
           <div class="code-result">
             <h4>Flex - center</h4>
@@ -177,15 +177,17 @@
 
           <h3>Baseline Alignment</h3>
           <p>아이템 내부 텍스트의 베이스라인(기준선)을 기준으로 아이템들을 정렬한다.</p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      align-items: baseline
-      height: 120px
+          <pre><code class="language-css"><!--
+      display: flex;
+      align-items: baseline;
+      height: 120px;
 
-      .item:nth-child(1)
-        font-size: 14px
-      .item:nth-child(2)
-        font-size: 32px
+      .item:nth-child(1) {
+        font-size: 14px;
+      }
+      .item:nth-child(2) {
+        font-size: 32px;
+      }
       --></code></pre>
           <div class="code-result">
             <div class="container flex-ex-baseline">
@@ -199,12 +201,12 @@
             <code class="language-css">safe</code> 키워드는 정렬로 인해 자식 요소가 컨테이너 외부로 잘려 나가는 것을
             방지한다.
           </p>
-          <pre><code class="language-sass"><!--
-      display: flex
-      flex-direction: column
-      align-items: safe center
-      height: 80px
-      overflow: auto
+          <pre><code class="language-css"><!--
+      display: flex;
+      flex-direction: column;
+      align-items: safe center;
+      height: 80px;
+      overflow: auto;
       --></code></pre>
           <div class="code-result">
             <div class="container flex-ex-safe">
@@ -219,16 +221,18 @@
           <code class="language-css">align-items</code>(또는 <code class="language-css">align-self</code>)의
           <code class="language-css">anchor-center</code> 키워드를 통해 앵커 요소의 중앙에 정렬될 수 있다.
         </p>
-        <pre><code class="language-sass"><!--
-      .anchor-target
-        anchor-name: --my-anchor
+        <pre><code class="language-css"><!--
+      .anchor-target {
+        anchor-name: --my-anchor;
+      }
 
-      .absolute-item
-        position: absolute
-        position-anchor: --my-anchor
-        top: anchor(bottom)
-        justify-self: anchor-center
-        align-self: anchor-center
+      .absolute-item {
+        position: absolute;
+        position-anchor: --my-anchor;
+        top: anchor(bottom);
+        justify-self: anchor-center;
+        align-self: anchor-center;
+      }
       --></code></pre>
         <div class="code-result">
           <div class="container ex-anchor-position">
